@@ -1,0 +1,36 @@
+# Build results & intermediate files (odpowiednik __pycache__ / build / dist)
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio / Rider / VS Code / .NET user & temp files
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+*.*proj.user
+*.dbmdl
+*.jfm
+*.nupkg
+*.snupkg
+*.pyc
+
+# Local secrets & environment configs (odpowiednik .env)
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+secrets.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test / coverage artifacts
+TestResults/
+coverage*.xml
+*.coverage

@@ -1,2 +1,5 @@
-Console.WriteLine("EOD Learning Application");
-Console.WriteLine("Document processing module initialized.");
+using CSharpLearning.Documents;
+
+var document = new Document();
+
+document.DisplayInfo();

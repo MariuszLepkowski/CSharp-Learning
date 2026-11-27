@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CSharpLearning.Application/1.0.0": {
+        "dependencies": {
+          "CSharpLearning.Domain": "1.0.0"
+        },
+        "runtime": {
+          "CSharpLearning.Application.dll": {}
+        }
+      },
+      "CSharpLearning.Domain/1.0.0": {
+        "runtime": {
+          "CSharpLearning.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CSharpLearning.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CSharpLearning.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

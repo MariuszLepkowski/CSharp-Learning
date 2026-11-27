@@ -7,6 +7,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{756D539E-704
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharpLearning", "src\CSharpLearning\CSharpLearning.csproj", "{17D8CD66-E457-478B-A6E2-C39D4231C0C7}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharpLearning.Domain", "src\CSharpLearning.Domain\CSharpLearning.Domain.csproj", "{1B3202E8-31A9-48A0-89F9-931EB2AACC7D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharpLearning.Application", "src\CSharpLearning.Application\CSharpLearning.Application.csproj", "{BBD8D8D2-CA0C-498F-8370-4939DBF977F4}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -20,8 +24,18 @@ Global
 		{17D8CD66-E457-478B-A6E2-C39D4231C0C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{17D8CD66-E457-478B-A6E2-C39D4231C0C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{17D8CD66-E457-478B-A6E2-C39D4231C0C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B3202E8-31A9-48A0-89F9-931EB2AACC7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B3202E8-31A9-48A0-89F9-931EB2AACC7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B3202E8-31A9-48A0-89F9-931EB2AACC7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B3202E8-31A9-48A0-89F9-931EB2AACC7D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BBD8D8D2-CA0C-498F-8370-4939DBF977F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BBD8D8D2-CA0C-498F-8370-4939DBF977F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BBD8D8D2-CA0C-498F-8370-4939DBF977F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BBD8D8D2-CA0C-498F-8370-4939DBF977F4}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{17D8CD66-E457-478B-A6E2-C39D4231C0C7} = {756D539E-704A-4538-9686-A723EB45F692}
+		{1B3202E8-31A9-48A0-89F9-931EB2AACC7D} = {756D539E-704A-4538-9686-A723EB45F692}
+		{BBD8D8D2-CA0C-498F-8370-4939DBF977F4} = {756D539E-704A-4538-9686-A723EB45F692}
 	EndGlobalSection
 EndGlobal
